@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Stride</string>
+<key>CFBundleDisplayName</key><string>Stride</string>
+<key>CFBundleIdentifier</key><string>local.stride.displaylinks</string>
+<key>CFBundleExecutable</key><string>Stride</string>
+<key>CFBundleIconFile</key><string>Stride</string>
+<key>CFBundleVersion</key><string>10</string>
+<key>CFBundleShortVersionString</key><string>2.0.0</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>LSUIElement</key><true/>
+<key>LSMultipleInstancesProhibited</key><true/>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+<key>NSAccessibilityUsageDescription</key><string>Allow Stride to move your pointer between the displays you connect.</string>
+</dict></plist>
